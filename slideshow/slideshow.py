@@ -4,7 +4,9 @@ import tkinter as tk
 from PIL import Image, ImageTk
 import random
 import glob
+from time import sleep
 
+sleep(30) # pause to give system moment to startup
 
 class gui:
     def __init__(self, mainwin):
